@@ -4,8 +4,8 @@
   "description": "",
   "main": "server.js",
   "scripts": {
-    "start": "nodemon server.js",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node -e \"require('./server').startServer()\"",
+    "test": "node --test --experimental-test-coverage --test-coverage-include=\"app.js,server.js,utils/**/*.js\" --test-coverage-exclude=\"**/*.test.js,**/node_modules/**\" --test-coverage-lines=100 --test-coverage-branches=100 --test-coverage-functions=100"
   },
   "keywords": [],
   "author": "",
@@ -20,5 +20,6 @@
     "node-latex": "^3.1.0",
     "nodemon": "^3.1.10",
     "stream": "^0.0.3"
-  }
+  },
+  "devDependencies": {}
 }
